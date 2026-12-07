@@ -1,0 +1,1308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff5f7;
+    color: #4a2634;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: #f8dce5;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 5px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+.counter-section {
+    background: white;
+    border-radius: 20px;
+    padding: 40px 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.counter-section h2 {
+    margin-bottom: 25px;
+}
+
+#counter {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d64b79;
+    line-height: 1.7;
+}
+
+.counter-section p {
+    margin-top: 15px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px 10px;
+    text-align: center;
+    text-decoration: none;
+    color: #4a2634;
+    font-size: 35px;
+    box-shadow: 0 5px 15px #00000010;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    background: #ffe5ed;
+}
+
+.menu-card span {
+    display: block;
+    font-size: 16px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #9b7180;
+}
+
+@media (max-width: 500px) {
+    #counter {
+        font-size: 21px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+/* MODERN ZAMAN SAYACI */
+
+.counter-section {
+    background: linear-gradient(135deg, #fff, #ffe8ef);
+    border: 1px solid #f5d2df;
+    border-radius: 25px;
+    padding: 45px 20px;
+    box-shadow: 0 10px 35px #d98ba51c;
+}
+
+.counter-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.counter-title h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.counter-title span {
+    color: #d64b79;
+    font-size: 20px;
+}
+
+.counter-subtitle {
+    margin-top: 15px;
+    color: #9b7180;
+    font-size: 14px;
+}
+
+.counter-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.time-box {
+    width: 115px;
+    height: 110px;
+    background: white;
+    border: 1px solid #f4d5df;
+    border-radius: 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px #d98ba51c;
+}
+
+.time-box strong {
+    font-size: 32px;
+    color: #c94d78;
+}
+
+.time-box span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #987281;
+    margin-top: 8px;
+}
+
+.days-box {
+    background: linear-gradient(145deg, #f7c8d8, #fce5ed);
+}
+
+.days-box strong {
+    color: #9e315b;
+}
+
+.start-date {
+    margin-top: 25px;
+    color: #bd6b89;
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+    .counter-boxes {
+        gap: 9px;
+    }
+
+    .time-box {
+        width: 70px;
+        height: 85px;
+    }
+
+    .time-box strong {
+        font-size: 23px;
+    }
+
+    .time-box span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .counter-title h2 {
+        font-size: 18px;
+    }
+}
+/* OYUNLAR SAYFASI */
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 25px;
+    padding: 12px 20px;
+    background: white;
+    color: #bd5278;
+    text-decoration: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000010;
+    font-weight: bold;
+}
+
+.games-heading {
+    text-align: center;
+    margin: 25px 0 35px;
+}
+
+.games-heading h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.games-heading p {
+    color: #987281;
+}
+
+.games-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.game-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 22px;
+    text-align: center;
+    border: 1px solid #f4d5df;
+    box-shadow: 0 8px 25px #d98ba51c;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px #d98ba530;
+}
+
+.game-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.game-card h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.game-card p {
+    color: #987281;
+    line-height: 1.6;
+    min-height: 75px;
+}
+
+.game-card button {
+    margin-top: 20px;
+    padding: 13px 35px;
+    border: none;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game-card button:hover {
+    background: #b83f6a;
+}
+
+@media (max-width: 600px) {
+    .games-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* XOX OYUNU */
+
+.xox-section {
+    text-align: center;
+    background: white;
+    padding: 30px 15px;
+    border-radius: 22px;
+    max-width: 450px;
+    margin: auto;
+    box-shadow: 0 8px 25px #d98ba51c;
+}
+
+.xox-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#game-status {
+    color: #c94d78;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.xox-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 330px;
+    margin: auto;
+}
+
+.cell {
+    aspect-ratio: 1;
+    border: 2px solid #f4d5df;
+    background: #fff5f7;
+    border-radius: 15px;
+    font-size: 42px;
+    font-weight: bold;
+    color: #c94d78;
+    cursor: pointer;
+}
+
+.cell:hover {
+    background: #ffe5ed;
+}
+
+.restart-button {
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #d85c86;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+.play-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 35px;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.play-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 35px;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.play-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 35px;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.play-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 35px;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.play-button:hover {
+    background: #b83f6a;
+}
+/* SATRANÇ TASARIMI */
+
+.chess-section {
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px #d98ba51c;
+}
+
+.chess-section h2 {
+    margin-bottom: 15px;
+}
+
+#chess-status {
+    color: #c94d78;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#chessboard {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+}
+
+.chess-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.chess-buttons button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.chess-buttons button:hover {
+    background: #b83f6a;
+}
+/* Seçilen satranç karesi */
+.selected-square {
+    background: #f6d365 !important;
+}
+
+/* Gidilebilecek boş kareler */
+.possible-move {
+    background: radial-gradient(
+        circle,
+        rgba(45, 160, 95, 0.65) 22%,
+        transparent 25%
+    ) !important;
+}
+
+/* Taş bulunan hedef kare */
+.possible-move:has(img) {
+    background: radial-gradient(
+        circle,
+        transparent 55%,
+        rgba(45, 160, 95, 0.75) 58%
+    ) !important;
+}
+
+/* Hamle geçmişi */
+#move-history {
+    max-height: 220px;
+    overflow-y: auto;
+    margin-top: 15px;
+    padding: 12px;
+    background: #fff5f8;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.move-row {
+    padding: 8px;
+    border-bottom: 1px solid #f3dce5;
+    font-size: 14px;
+}
+/* PROFESYONEL SATRANÇ TASARIMI */
+
+.chess-section {
+    background: linear-gradient(145deg, #fffaf7, #f5e8df);
+    border: 1px solid #e5cbb9;
+    border-radius: 25px;
+    padding: 30px 20px;
+    box-shadow: 0 15px 40px rgba(75, 43, 25, 0.12);
+}
+
+#chessboard {
+    width: 100%;
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 9px;
+    background: linear-gradient(135deg, #69452e, #301d15);
+    border-radius: 12px;
+    box-shadow:
+        0 12px 25px rgba(0,0,0,0.25),
+        inset 0 0 8px rgba(255,255,255,0.2);
+}
+
+/* Açık kareler */
+.white-1e1d7 {
+    background: #f0d9b5 !important;
+}
+
+/* Koyu kareler */
+.black-3c85d {
+    background: #a66d45 !important;
+}
+
+/* Seçilen kare */
+.selected-square {
+    background: #f6d365 !important;
+}
+
+/* Gidilebilecek kareler */
+.possible-move {
+    background: radial-gradient(
+        circle,
+        rgba(35, 145, 85, 0.75) 22%,
+        transparent 27%
+    ) !important;
+}
+
+/* Taş bulunan hedef kare */
+.possible-move:has(img) {
+    background: radial-gradient(
+        circle,
+        transparent 55%,
+        rgba(35, 145, 85, 0.8) 60%
+    ) !important;
+}
+
+/* Satranç başlığı */
+.chess-section h2 {
+    color: #69452e;
+    font-size: 25px;
+}
+
+/* Durum yazısı */
+#chess-status {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #fff;
+    border-radius: 30px;
+    color: #795239;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+.sound-control {
+    margin: 15px 0;
+}
+
+#sound-toggle {
+    padding: 10px 22px;
+    border: 1px solid #d9b9a5;
+    border-radius: 25px;
+    background: #fffaf7;
+    color: #69452e;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#sound-toggle:hover {
+    background: #ead4c4;
+    transform: translateY(-2px);
+}
+/* ANA SAYFA 3D GÖRSELLER */
+
+.decoration-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 45px auto;
+    flex-wrap: wrap;
+}
+
+.decoration-card {
+    width: 220px;
+    min-height: 250px;
+    padding: 20px;
+    background: linear-gradient(145deg, #fff, #fff0f5);
+    border: 1px solid #f5d2df;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(216, 92, 134, 0.12);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.decoration-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(216, 92, 134, 0.2);
+}
+
+.decoration-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.decoration-card h3 {
+    color: #c94d78;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+@media (max-width: 500px) {
+    .decoration-section {
+        gap: 15px;
+    }
+
+    .decoration-card {
+        width: 145px;
+        min-height: 190px;
+        padding: 12px;
+    }
+
+    .decoration-card img {
+        height: 130px;
+    }
+}
+.flower-card {
+    position: absolute;
+    left: 3%;
+    top: 0;
+    width: 220px;
+    height: 280px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.flower-container {
+    width: 220px;
+    height: 280px;
+    margin: 0;
+    transform: scale(1.2);
+    background: transparent;
+}
+
+.flower {
+    transform-style: preserve-3d;
+}
+
+.decoration-section {
+    min-height: 320px;
+    background: transparent !important;
+}
+/* ANI DUVARI */
+
+.memories-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.memories-section h2 {
+    color: #c94d78;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.memories-section > p {
+    color: #94717e;
+    margin-bottom: 30px;
+}
+
+.memory-upload {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #f5d2df;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d98ba51c;
+}
+
+.memory-upload input,
+.memory-upload textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #efd2dd;
+    border-radius: 10px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.memory-upload textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.memory-upload button {
+    padding: 13px 30px;
+    border: none;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.memory-upload button:hover {
+    background: #b83f6a;
+}
+
+.memory-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.memory-card {
+    background: white;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #d98ba51c;
+    text-align: left;
+}
+
+.memory-card img,
+.memory-card video {
+    width: 100%;
+    border-radius: 12px;
+    max-height: 250px;
+    object-fit: cover;
+}
+
+.memory-card h3 {
+    color: #c94d78;
+    margin: 12px 0 5px;
+}
+
+.memory-card p {
+    color: #795d68;
+    font-size: 14px;
+}
+/* ANI SILME BUTONU */
+
+.delete-memory {
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px;
+    border: none;
+    border-radius: 10px;
+    background: #ffe5eb;
+    color: #c94d78;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delete-memory:hover {
+    background: #f8cbd8;
+}
+
+/* BUYUK FOTOĞRAF EKRANI */
+
+.image-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(25, 15, 20, 0.92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 30px;
+}
+
+.image-overlay img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.close-image {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #c94d78;
+    font-size: 22px;
+    cursor: pointer;
+}
+/* NOTLAR SAYFASI */
+
+.notes-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.notes-section h2 {
+    color: #c94d78;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.notes-section > p {
+    color: #94717e;
+    margin-bottom: 30px;
+}
+
+/* NOT YAZMA ALANI */
+
+.note-form {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #f5d2df;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d98ba51c;
+}
+
+.note-form input,
+.note-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #efd2dd;
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+.note-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.note-form button {
+    padding: 13px 30px;
+    border: none;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.note-form button:hover {
+    background: #b83f6a;
+    transform: translateY(-2px);
+}
+
+/* NOT KARTLARI */
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.note-card {
+    padding: 22px;
+    background: linear-gradient(145deg, #fff, #fff0f5);
+    border: 1px solid #f5d2df;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px #d98ba51c;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.note-card:hover {
+    transform: translateY(-5px);
+}
+
+.note-card h3 {
+    color: #c94d78;
+    margin-bottom: 12px;
+}
+
+.note-card p {
+    color: #795d68;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.note-date {
+    display: block;
+    margin-top: 18px;
+    color: #ad8996;
+    font-size: 12px;
+}
+
+.delete-note {
+    margin-top: 15px;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 9px;
+    background: #ffe5eb;
+    color: #c94d78;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* MÜZİK NOTLARI */
+
+.music-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.music-section h2 {
+    color: #c94d78;
+    font-size: 28px;
+}
+
+.music-section > p {
+    color: #94717e;
+    margin-bottom: 30px;
+}
+
+.music-form {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #f5d2df;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d98ba51c;
+}
+
+.music-form input,
+.music-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #efd2dd;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+.music-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.music-form button {
+    padding: 13px 30px;
+    border: none;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.music-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.music-card {
+    padding: 20px;
+    background: white;
+    border: 1px solid #f5d2df;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px #d98ba51c;
+    text-align: left;
+}
+
+.music-card h3 {
+    color: #c94d78;
+}
+
+.music-card iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+    margin-top: 12px;
+}
+
+.music-card p {
+    color: #795d68;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+.delete-song {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 9px;
+    background: #ffe5eb;
+    color: #c94d78;
+    cursor: pointer;
+    font-weight: bold;
+}
+#song-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #efd2dd;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+#song-search:focus {
+    border-color: #d85c86;
+    box-shadow: 0 0 8px #d85c8640;
+}
+
+.music-form button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    background: #d85c86;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.music-form button:hover {
+    background: #b83f6a;
+}
+
+.music-card img {
+    margin-top: 12px;
+    object-fit: cover;
+}
+
+.music-card button {
+    margin-top: 15px;
+}
+/* INSTAGRAM TARZI MÜZİK LİSTESİ */
+
+#music-container,
+#saved-music-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.music-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 14px;
+    background: #202020;
+    text-align: left;
+}
+
+.music-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.music-card h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.music-card p {
+    font-size: 12px;
+    margin: 5px 0 0;
+    color: #aaa;
+}
+
+.music-card button {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+/* MÜZİK SAYFASI PROFESYONEL TASARIM */
+
+.music-section {
+    max-width: 850px;
+    margin: auto;
+}
+
+.music-form {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.music-form input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    background: #171717;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.music-form input:focus {
+    border-color: #39d98a;
+}
+
+.music-form button,
+.music-card button {
+    border: none;
+    border-radius: 10px;
+    padding: 11px 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.music-form button {
+    background: #39d98a;
+    color: #101010;
+}
+
+.music-form button:hover {
+    background: #25bd75;
+    transform: translateY(-2px);
+}
+
+#music-container,
+#saved-music-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.music-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px;
+    border: 1px solid #303030;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #202020, #151515);
+    transition: 0.2s;
+}
+
+.music-card:hover {
+    border-color: #39d98a;
+    transform: translateY(-2px);
+}
+
+.music-card img {
+    width: 62px;
+    height: 62px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.music-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.music-info h3 {
+    font-size: 14px;
+    color: white;
+    margin: 0 0 6px;
+    overflow-wrap: anywhere;
+}
+
+.music-info p {
+    font-size: 12px;
+    color: #aaa;
+    margin: 4px 0;
+}
+
+.music-buttons {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.play-btn {
+    background: #39d98a;
+    color: #101010;
+}
+
+.note-btn {
+    background: #303b35;
+    color: #80eab1;
+}
+
+.delete-btn {
+    background: #422727;
+    color: #ff8585;
+}
+
+.music-card button:hover {
+    filter: brightness(1.2);
+    transform: scale(1.04);
+}
+
+.music-section hr {
+    border: none;
+    border-top: 1px solid #333;
+    margin: 35px 0;
+}
+
+@media (max-width: 600px) {
+    .music-card {
+        gap: 9px;
+        padding: 9px;
+    }
+
+    .music-card img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .music-buttons {
+        flex-direction: column;
+    }
+
+    .music-card button {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+}
+/* ŞU AN ÇALAN MÜZİK ÇUBUĞU */
+
+#now-playing {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    margin: 25px 0;
+    background: linear-gradient(120deg, #202b25, #151515);
+    border: 1px solid #39d98a;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(57, 217, 138, 0.08);
+}
+
+#now-playing-image {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    object-fit: cover;
+    display: none;
+}
+
+.now-playing-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.now-playing-info strong {
+    color: white;
+    font-size: 14px;
+}
+
+.now-playing-info span {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.playing-indicator {
+    color: #39d98a;
+    font-size: 27px;
+    animation: musicPulse 1s infinite alternate;
+}
+
+@keyframes musicPulse {
+    from {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+    to {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
