@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUR STORY - Müzik Notları</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+    <h1>OUR STORY</h1>
+    <p>Bizim Şarkılarımız 🎵</p>
+</header>
+
+<main>
+    <a href="../index.html" class="back-button">← Ana Sayfaya Dön</a>
+
+   <section class="music-section">
+
+    <h2>🎵 Müzik Notlarımız</h2>
+    <p>Şarkını seç, mesajını bırak.</p>
+
+    <div class="music-form">
+        <input
+            type="text"
+            id="song-search"
+            placeholder="Şarkı veya sanatçı ara..."
+        >
+        <button onclick="searchSongs()">Şarkı Ara</button>
+    </div>
+
+    <div id="music-container"></div>
+    <div id="now-playing">
+    <img id="now-playing-image" src="" alt="">
+    <div class="now-playing-info">
+        <strong id="now-playing-title">Henüz şarkı seçilmedi</strong>
+        <span id="now-playing-artist">Bir şarkı seç</span>
+    </div>
+    <span class="playing-indicator">♫</span>
+</div>
+
+    <hr>
+
+    <h2>Bizim Notlarımız 💗</h2>
+    <div id="saved-music-container"></div>
+
+</section>
+</main>
+
+<script src="../music.js"></script>
+</body>
+</html>
