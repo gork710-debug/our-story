@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUR STORY - Notlarımız</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>OUR STORY</h1>
+    <p>Birbirimize Bıraktığımız Notlar 💌</p>
+</header>
+
+<main>
+
+    <a href="../index.html" class="back-button">
+        ← Ana Sayfaya Dön
+    </a>
+
+    <section class="notes-section">
+
+        <h2>Notlarımız 💗</h2>
+        <p>Birbirimize söylemek istediklerimiz...</p>
+
+        <div class="note-form">
+
+            <input
+                type="text"
+                id="note-title"
+                placeholder="Notun başlığı..."
+            >
+
+            <textarea
+                id="note-content"
+                placeholder="Buraya içinden geçenleri yaz..."
+            ></textarea>
+
+            <button onclick="addNote()">
+                Not Bırak 💌
+            </button>
+
+        </div>
+
+        <div id="notes-container" class="notes-container">
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="../notes.js"></script>
+
+</body>
+</html>

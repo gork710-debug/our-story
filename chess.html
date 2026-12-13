@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OUR STORY - Satranç</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+   <link rel="stylesheet" href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>OUR STORY</h1>
+    <p>Satranç Zamanı ♟️</p>
+</header>
+
+<main>
+
+    <a href="games.html" class="back-button">
+        ← Oyunlara Dön
+    </a>
+
+    <section class="chess-section">
+
+        <h2>Tuana ♡ Görkem</h2>
+
+        <p id="chess-status">Beyazın sırası</p>
+
+        <div id="chessboard"></div>
+<div class="sound-control">
+    <button id="sound-toggle" onclick="toggleSound()">
+        🔊 Ses Açık
+    </button>
+</div>
+
+            <button onclick="resetChess()">
+                Yeniden Başlat
+            </button>
+
+            <button onclick="flipBoard()">
+                Tahtayı Çevir
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+<script src="../chess.js"></script>
+</body>
+</html>
