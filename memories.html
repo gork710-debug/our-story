@@ -32,7 +32,21 @@
 
             <textarea id="memory-description" placeholder="Bu anıyı anlat..."></textarea>
 
-            <input type="file" id="memory-file" accept="image/*,video/*">
+            
+<label for="memory-file" class="memory-file-label">
+    <span class="upload-icon">♡</span>
+    <strong>Fotoğraf veya Video Ekle</strong>
+    <small>Anılarımızı buraya taşıyalım ✨</small>
+    <span class="upload-button">Dosya Seç</span>
+</label>
+
+<input
+    type="file"
+    id="memory-file"
+    accept="image/*,video/*"
+    class="hidden-memory-input"
+>
+
 
             <button onclick="addMemory()">Anı Ekle ❤️</button>
 
