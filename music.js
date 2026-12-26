@@ -1,5 +1,5 @@
-const SUPABASE_URL = "https://iforcnmwoouqqxxbandx.supabase.co/";
-const SUPABASE_KEY = "sb_publishable_63_Aa6GeZAVu9eSX36EZBQ_dV80ALML";
+const SUPABASE_URL = "https://jhkgyikxetiewqmibtjg.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_EPXc9QR_pUbwYjR4sTpBww_q80LDXb3";
 // SUPABASE AYARLARI
 
 const musicContainer = document.getElementById("music-container");
