@@ -1,6 +1,40 @@
 const memoryGallery = document.getElementById("memory-gallery");
 
 const supabaseClient = window.ourStorySupabase;
+// Fotoğraf veya video seçildiğinde önizleme göster
+const memoryFileInput = document.getElementById("memory-file");
+const memoryPreview = document.getElementById("memory-preview");
+
+memoryFileInput.addEventListener("change", function () {
+    memoryPreview.innerHTML = "";
+
+    const file = this.files[0];
+
+    if (!file) return;
+
+    const previewURL = URL.createObjectURL(file);
+
+    let previewElement;
+
+    if (file.type.startsWith("image/")) {
+        previewElement = document.createElement("img");
+    } else if (file.type.startsWith("video/")) {
+        previewElement = document.createElement("video");
+        previewElement.controls = true;
+    } else {
+        return;
+    }
+
+    previewElement.src = previewURL;
+    previewElement.style.maxWidth = "250px";
+    previewElement.style.maxHeight = "250px";
+    previewElement.style.objectFit = "contain";
+    previewElement.style.display = "block";
+    previewElement.style.margin = "15px auto";
+    previewElement.style.borderRadius = "12px";
+
+    memoryPreview.appendChild(previewElement);
+});
 
 let coupleId = null;
 
