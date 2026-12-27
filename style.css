@@ -4189,8 +4189,6 @@ footer {
 .music-form button:hover {
     transform: translateY(-2px);
 }
-/* MOBİL TARİH SAYACI DÜZENLEMESİ */
-
 @media (max-width: 500px) {
     .counter-section {
         padding: 30px 12px;

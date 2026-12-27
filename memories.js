@@ -27,6 +27,7 @@ async function initializeMemories() {
     }
 
     coupleId = membership.couple_id;
+    console.log("ÇİFT ID BAŞARIYLA ALINDI:", coupleId);
 
     await loadMemories();
 }

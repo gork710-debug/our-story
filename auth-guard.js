@@ -1,10 +1,32 @@
 (async function () {
-    const isPagesFolder = window.location.pathname.includes("/pages/");
-    const loginPath = isPagesFolder ? "../login.html" : "login.html";
+    // Supabase bağlantısını kontrol et
+    const supabaseClient = window.ourStorySupabase;
 
-    const { data, error } = await window.ourStorySupabase.auth.getSession();
+    if (!supabaseClient) {
+        console.error("Supabase bağlantısı bulunamadı!");
+        return;
+    }
 
-    if (error || !data.session) {
-        window.location.replace(loginPath);
+    // Kullanıcının oturumunu kontrol et
+    try {
+        const { data, error } = await supabaseClient.auth.getSession();
+
+        if (error) {
+            console.error("Oturum kontrol hatası:", error.message);
+            return;
+        }
+
+        // Oturum yoksa giriş sayfasına yönlendir
+        if (!data.session) {
+            const isPagesFolder = window.location.pathname.includes("/pages/");
+            const loginPath = isPagesFolder
+                ? "../login.html"
+                : "login.html";
+
+            window.location.replace(loginPath);
+        }
+
+    } catch (error) {
+        console.error("Auth Guard hatası:", error);
     }
 })();
